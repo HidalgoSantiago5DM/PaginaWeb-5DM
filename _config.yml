@@ -1,2 +1,54 @@
 title: Mi sitio web
 description: Mi primera página publicada con GitHub Pages
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub es god</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            max-width: 600px;
+            margin: 40px auto;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        h1 {
+            color: #24292e;
+            text-align: center;
+        }
+        p {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 15px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body>
+    <h1>GitHub es una maravilla 🔥</h1>
+
+    <p>
+        GitHub es básicamente el lugar donde vive casi todo el código del planeta. 
+        Es fácil de usar, gratuito para casi todo y te permite guardar tus proyectos sin miedo a perderlos.
+    </p>
+
+    <p>
+        Puedes colaborar con otra gente, ver el historial de cambios y hasta clonar proyectos enteros con un solo clic. 
+        En serio, una vez que te acostumbras ya no quieres vivir sin él.
+    </p>
+
+    <p>
+        Y si hablamos de mods de Minecraft… GitHub es prácticamente el paraíso. 
+        Casi todos los mods buenos están ahí, con su código abierto, actualizaciones y gente ayudándose. 
+        Si quieres hacer o instalar mods, GitHub es tu mejor amigo.
+    </p>
+
+    <p style="text-align: center; font-weight: bold;">
+        En resumen: GitHub = 10/10 👌
+    </p>
+</body>
+</html>
